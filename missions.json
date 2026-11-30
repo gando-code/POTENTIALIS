@@ -318,5 +318,165 @@
     "status": "proposed",
     "evidence": "none",
     "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 41,
+    "name": "OMNI-COMPOSSIBILITAS",
+    "benchmark": "joint viability under incompatible constraints",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare feasible joint allocations against equal allocation at fixed resource budget"
+  },
+  {
+    "id": 42,
+    "name": "CAUSALIS REDUNDANTIA",
+    "benchmark": "common-cause failure",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare heterogeneous and homogeneous redundancy at equal cost"
+  },
+  {
+    "id": 43,
+    "name": "ONTOGENESIS APERTA",
+    "benchmark": "contained artificial life",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Measure persistence of simulated organization under finite resource input"
+  },
+  {
+    "id": 44,
+    "name": "FINITUDINIS TRANSCENDENTIA",
+    "benchmark": "lifecycle efficiency",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare useful output per joule including overhead"
+  },
+  {
+    "id": 45,
+    "name": "ANTECEDENTIA CUSTODIA",
+    "benchmark": "early warning",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare held-out regime shift prediction against persistence baseline"
+  },
+  {
+    "id": 46,
+    "name": "SOVEREIGN GENESIS",
+    "benchmark": "independent reproduction",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Measure independent reproduction success without inaccessible dependencies"
+  },
+  {
+    "id": 47,
+    "name": "EXPERIENCIA PLURALIS",
+    "benchmark": "voluntary accessibility",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare accessible options with opt-out preserved"
+  },
+  {
+    "id": 48,
+    "name": "INTERSTITIUM VITALIS",
+    "benchmark": "coupled habitat exchange",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Check mass and energy balance and viability constraints"
+  },
+  {
+    "id": 49,
+    "name": "MORALIS CONVERGENTIA",
+    "benchmark": "heterogeneous preference bargaining",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare minimum participant outcome and consent violations"
+  },
+  {
+    "id": 50,
+    "name": "COSMIC RESTITUTIO",
+    "benchmark": "orbital environmental remediation",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare modeled net environmental risk with nonintervention"
+  },
+  {
+    "id": 51,
+    "name": "EPISTEMICA LIBERTAS",
+    "benchmark": "symbolic model discovery",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare held-out error and model complexity"
+  },
+  {
+    "id": 52,
+    "name": "CONTINUUM NON-IDENTICUM",
+    "benchmark": "functional recovery",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Measure restored service functions without claiming identity"
+  },
+  {
+    "id": 53,
+    "name": "PLURALIS TEMPORALIS",
+    "benchmark": "multirate participation",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Measure slow-agent influence and service quality"
+  },
+  {
+    "id": 54,
+    "name": "REGENESIS NEGATIVA",
+    "benchmark": "safe retirement",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare service loss and lifecycle harm against continued operation"
+  },
+  {
+    "id": 55,
+    "name": "INFINITAS NON-DOMINANS",
+    "benchmark": "authority isolation",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Check unauthorized permissions under capacity scaling"
+  },
+  {
+    "id": 56,
+    "name": "PROVENIENTIA EXISTENTIALIS",
+    "benchmark": "provenance integrity",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Detect simulated unauthorized modifications"
+  },
+  {
+    "id": 57,
+    "name": "OMNI-SUBSIDIARITAS",
+    "benchmark": "federated coordination",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare local autonomy and service quality against centralized control"
+  },
+  {
+    "id": 58,
+    "name": "LIMINALIS EXPLORATOR",
+    "benchmark": "physical consistency",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Classify known valid and contradictory toy mechanisms"
+  },
+  {
+    "id": 59,
+    "name": "BENEFICIUM CASCADA",
+    "benchmark": "positive externalities",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare net network benefit after indirect costs"
+  },
+  {
+    "id": 60,
+    "name": "OMNI-ALTERITAS ABSOLUTA",
+    "benchmark": "pluralistic revisable objectives",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Compare irreversible option loss against fixed-objective baseline"
   }
 ]
