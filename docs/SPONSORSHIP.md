@@ -1,0 +1,2 @@
+# Sponsorship prospectus
+Proposed discovery $5k, validation $25k, pilot $100k, consortium $250k+. No committed funding. 120-day pilot: days 1–30 baseline; 31–60 falsification; 61–90 integration; 91–120 independent review. Deliver source, reproducibility instructions, negative results, cost model and safety case. Negotiate IP, publication, acceptance and payment terms before work. Government and defense applications limited to non-offensive resilience; verify eligibility and export controls before sharing. No classified or personal data in this public repository.
