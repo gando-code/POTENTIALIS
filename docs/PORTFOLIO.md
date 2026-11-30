@@ -1,0 +1,2 @@
+# Institutional data room index
+Required separate documents: executive teaser; government resilience brief; techno-economic whitepaper; readiness roadmap; OEM prospectus; IP and research security; capital stack; adversarial diligence; 40 mission prospectuses; pilot SOW; governance; visual atlas; systems architecture; risk register; financial model; independent validation; grant narrative; advisory charter; publication plan. Status: prior portfolio drafts exist outside this repository; this index is not their full content.
