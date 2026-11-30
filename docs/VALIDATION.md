@@ -1,0 +1,2 @@
+# Evidence gates
+HRL 0 conjecture; HRL 1 coherent model; HRL 2 discriminating prediction. These are internal labels, not official TRLs. TRL 1–9 requires domain-specific evidence. Every mission must record units, causal assumptions, resource conservation, baseline, uncertainty, failure threshold, reproducibility and independent review. No simulation proves consciousness transfer or exotic physics. Stop unsafe experiments. Compare alternative explanations. Report null results.
