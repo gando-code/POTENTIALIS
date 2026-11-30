@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "OMNI-VITA",
+    "benchmark": "repair reliability",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 2,
+    "name": "PAN-EXISTENTIAL AEGIS",
+    "benchmark": "hazard recovery",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 3,
+    "name": "EUDAEMONIA",
+    "benchmark": "welfare proxy sensitivity",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 4,
+    "name": "NOESIS LIBERTAS",
+    "benchmark": "permission revocation",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 5,
+    "name": "ABUNDANTIA",
+    "benchmark": "resource allocation",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 6,
+    "name": "BIOSPHERA",
+    "benchmark": "nutrient balance",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 7,
+    "name": "MNEMOSYNE",
+    "benchmark": "archive erasure recovery",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 8,
+    "name": "XENOSYMBIOSIS",
+    "benchmark": "noisy channel decoding",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 9,
+    "name": "PAX",
+    "benchmark": "cooperation incentives",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 10,
+    "name": "METAMORPHOSIS",
+    "benchmark": "reversible state transitions",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 11,
+    "name": "OMNIGENESIS HAVEN",
+    "benchmark": "habitat mass balance",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 12,
+    "name": "SOPHIA",
+    "benchmark": "ensemble calibration",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 13,
+    "name": "HORIZON",
+    "benchmark": "unitary scrambling toy model",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 14,
+    "name": "CHRONOS",
+    "benchmark": "exergy accounting",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 15,
+    "name": "AXIOM",
+    "benchmark": "competing cosmology models",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 16,
+    "name": "GENESIS PERMISSIVA",
+    "benchmark": "contamination risk",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 17,
+    "name": "INCOGNITA",
+    "benchmark": "held-out disturbances",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 18,
+    "name": "NOVELTY",
+    "benchmark": "diversity of options",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 19,
+    "name": "REGENESIS RECURSIVA",
+    "benchmark": "repair tool dependencies",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 20,
+    "name": "OMNI-PLURI",
+    "benchmark": "interoperability contracts",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 21,
+    "name": "POSSIBILITAS",
+    "benchmark": "reachable state count",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 22,
+    "name": "IRREVERSIBILIS",
+    "benchmark": "residual information",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 23,
+    "name": "EVOLUTIO",
+    "benchmark": "adaptation under shift",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 24,
+    "name": "ONTO-BRIDGE",
+    "benchmark": "interface compatibility",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 25,
+    "name": "CAUSALIS",
+    "benchmark": "causal confounding",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 26,
+    "name": "INVARIANTIA",
+    "benchmark": "viability boundaries",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 27,
+    "name": "IGNORANTIA",
+    "benchmark": "model discrepancy",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 28,
+    "name": "NON-EXTRACTIVA",
+    "benchmark": "material lifecycle",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 29,
+    "name": "SENTIENTIA",
+    "benchmark": "moral uncertainty",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 30,
+    "name": "HEREDITAS",
+    "benchmark": "maintenance liabilities",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 31,
+    "name": "VERITAS",
+    "benchmark": "record corroboration",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 32,
+    "name": "HABITABILITAS",
+    "benchmark": "thermal habitat balance",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 33,
+    "name": "POTENTIA",
+    "benchmark": "deployment safety gates",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 34,
+    "name": "CHRONO-DIALOGOS",
+    "benchmark": "delay tolerant delivery",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 35,
+    "name": "SYMBIOSIS",
+    "benchmark": "minimum participant welfare",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 36,
+    "name": "REGENESIS SEED",
+    "benchmark": "recovery dependency graph",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 37,
+    "name": "DIVERSITAS",
+    "benchmark": "correlated failures",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 38,
+    "name": "META-AXIOMA",
+    "benchmark": "formal counterexamples",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 39,
+    "name": "LIBERTAS",
+    "benchmark": "authority failover",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  },
+  {
+    "id": 40,
+    "name": "OMNI-POTENTIALIS",
+    "benchmark": "hypothesis selection",
+    "status": "proposed",
+    "evidence": "none",
+    "gate": "Define units, baseline, independent test and failure threshold before claiming validation"
+  }
+]
