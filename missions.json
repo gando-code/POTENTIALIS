@@ -478,5 +478,165 @@
     "status": "proposed",
     "evidence": "none",
     "gate": "Compare irreversible option loss against fixed-objective baseline"
+  },
+  {
+    "id": 61,
+    "name": "OMNI-GENESIS MUTUALIS",
+    "benchmark": "complementary capability synthesis",
+    "gate": "Compare joint feasible outcomes with independent optimization at equal resource budget",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 62,
+    "name": "VULNERABILITAS NULLIFICANS",
+    "benchmark": "finite-state safety invariants",
+    "gate": "Reject if any reachable state violates invariant",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 63,
+    "name": "OMNI-ACCESSIBILITAS",
+    "benchmark": "heterogeneous accessibility",
+    "gate": "Measure task completion by participant class and exclusion",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 64,
+    "name": "REGENERATIO INVARIANTIUM",
+    "benchmark": "higher-order recovery dependencies",
+    "gate": "Reject recovery relying on unaccounted prerequisites",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 65,
+    "name": "EQUIVALENTIA NON-REDUCTIVA",
+    "benchmark": "partial-order welfare",
+    "gate": "Compare Pareto decisions with scalar aggregation and check hidden harm",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 66,
+    "name": "COSMOGENESIS RESPONSABILIS",
+    "benchmark": "closed habitat conservation",
+    "gate": "Check mass energy nutrient balances and contamination constraints",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 67,
+    "name": "INCOMMENSURABILIS DIALOGOS",
+    "benchmark": "interactive semantic grounding",
+    "gate": "Test randomized encodings on held-out tasks",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 68,
+    "name": "TEMPORIS RESTITUTIO",
+    "benchmark": "restored developmental options",
+    "gate": "Compare accessible future options and irreversible harm",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 69,
+    "name": "OMNI-COMPUTATIO FRUGALIS",
+    "benchmark": "resource-limited inference",
+    "gate": "Compare accuracy per joule and byte including verification overhead",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 70,
+    "name": "EXTERNALITAS TRANSPARENS",
+    "benchmark": "hidden lifecycle costs",
+    "gate": "Detect planted externalities in controlled supply-chain models",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 71,
+    "name": "OMNI-SALVAGE GENESIS",
+    "benchmark": "salvaged component synthesis",
+    "gate": "Compare lifecycle resource cost and safety with replacement",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 72,
+    "name": "ANTI-FRAGILITAS RESPONSABILIS",
+    "benchmark": "isolated fault learning",
+    "gate": "Compare held-out resilience against static redundancy without real exposure",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 73,
+    "name": "OMNI-LEGIBILITAS",
+    "benchmark": "independent reconstruction",
+    "gate": "Measure reproduction from specifications without original authority",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 74,
+    "name": "NON-EXISTENTIA CUSTODIA",
+    "benchmark": "creation governance under moral uncertainty",
+    "gate": "Use abstract non-sentient models to check unauthorized creation gates",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 75,
+    "name": "OMNI-RECONCILIATIO",
+    "benchmark": "cooperation after breach",
+    "gate": "Compare voluntary repeated-game recovery and exploitation risk",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 76,
+    "name": "COGNITIO MULTI-SUBSTRATA",
+    "benchmark": "heterogeneous reasoning ensembles",
+    "gate": "Compare held-out accuracy at equal compute and information",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 77,
+    "name": "OMNI-REVERSIBILITAS",
+    "benchmark": "staged infrastructure decisions",
+    "gate": "Compare option value and essential safety against irreversible baseline",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 78,
+    "name": "SINGULARITAS DISTRIBUTA",
+    "benchmark": "distributed innovation continuity",
+    "gate": "Measure service continuity after coordinator removal",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 79,
+    "name": "OMNI-INCERTITUDO VITALIS",
+    "benchmark": "robust competing-model policies",
+    "gate": "Compare worst-case outcomes at equal cost",
+    "status": "proposed",
+    "evidence": "none"
+  },
+  {
+    "id": 80,
+    "name": "OMNI-PLURI METAGENESIS ABSOLUTA",
+    "benchmark": "hypothesis generation and verification",
+    "gate": "Compare predictive accuracy reproducibility and benefit against fixed pipeline",
+    "status": "proposed",
+    "evidence": "none"
   }
 ]
